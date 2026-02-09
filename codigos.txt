@@ -1,0 +1,12 @@
+//criar comentarios - deixa o codigo organizado
+//let - cria variavel
+//prompt - ele faz uma pergunta e espera uma resposta
+//um sinal de =, atribui o valor
+//=== compara letras são iguais
+
+let aluno = prompt ("Qual é o nome do aluno?");
+if(aluno ==="Thamyris"){
+    console.log("aluno do 3°A");
+    }else{
+        console.log("não é aluno do 3°A")
+    }
